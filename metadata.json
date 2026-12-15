@@ -1,0 +1,6 @@
+{
+  "name": "Folio Press",
+  "description": "A full-stack editorial blogging platform with user accounts, rich article publishing, search, and interactive comment threads backed by RESTful APIs and SQLite.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
